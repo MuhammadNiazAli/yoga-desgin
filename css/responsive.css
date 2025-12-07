@@ -1,0 +1,385 @@
+@media (width = 425px){
+    .main{
+        height: 950px;
+    }
+    .ri-menu-line{
+        color: #111111;
+        margin-left: 250px;
+    }
+    ul{
+        width: 65%;
+        height: 100vh;
+        margin-top: 420px;
+    }
+    .ri-close-large-line{
+        margin-left: 80px;
+    }
+    .logo{
+        width: 60px;
+    }
+    .main-pic1{
+        margin-left: 125px;
+    }
+    .main-heading{
+        font-size: 40px;
+        margin-left: 120px;
+    }
+    .main-paragraph1{
+        font-size: 15px;
+        width: 350px;
+        margin-left: 60px;
+    }
+    .main-paragraph2{
+        font-size: 15px;
+        width: 350px;
+        margin-left: 60px;
+    }
+    .main-paragraph3{
+        font-size: 17px;
+        margin-left: 135px;
+        font-weight: 400;
+    }
+    .main-btn1{
+        font-size: 14px;
+        padding: 15px 60px;
+        border: 2px solid #111111;
+        margin-left: 110px;
+    }
+    .main-pic2{
+        margin-top: 170px;
+        margin-left: -235px;
+        width: 250px;
+    }
+    /* /////// */
+    .about{
+        height: 3050px;
+    }
+    
+.about-heading{
+    font-size: 26px;
+    margin-left: -215px;
+    width: 550px;
+    white-space: nowrap;
+}
+
+#about-container1{
+    flex-wrap: wrap;
+}
+#about-container2{
+    flex-wrap: wrap;
+}
+#about-container1 .box2{
+    margin-top: 10px;
+}
+#about-container1 .box3{
+    margin-top: 10px;
+}
+#about-container1 .box4{
+    margin-top: 10px;
+}
+
+#about-container2 .box5{
+    margin-top: 105px;
+}
+
+#about-container2 .box6{
+    margin-top: 10px;
+}
+#about-container2 .box7{
+    margin-top: 10px;
+}
+#about-container2 .box8{
+    margin-top: 10px;
+}
+.about-paragraphlast{
+    margin-top: 10px;
+    margin-left: 140px;
+    font-size: 16px;
+}
+/* /////// */
+.services-pic1{
+    width: 425px;
+}
+.services-pic2{
+    width: 435px;
+    margin-top: -5px;
+}
+.services-heading1{
+    margin-top: -880px;
+    font-size: 35px;
+    margin-left: -650px;
+
+}
+.services-paragraph1{
+    margin-left: 50px;
+    font-size: 20px;
+}
+
+.services-paragraphlastleft{
+    margin-left: -570px;
+}
+.services-heading2{
+    color: white;
+    margin-left: 80px;
+    font-size: 30px;
+    margin-top: 250px;
+}
+.services-paragraph2{
+    margin-top: 20px;
+    margin-left: 60px;
+}
+.services-paragraphlastright{
+    margin-top: 50px;
+    color: white;
+    margin-left: 135px;
+}
+/* /////// */
+.Yoga{
+    height: 480px;
+}
+.yoga-heading{
+    color: black;
+    margin-left: 115px;
+    font-size: 30px;
+    margin-top: 430px;
+}
+.yoga-paragraph1{
+    color: black;
+    font-size: 15px;
+    width: 340px;
+    margin-top: -200px;
+    margin-left: 50px;
+}
+.yogaparagraphsp1{
+    color: black;
+   margin-left: 1px;
+}
+.yoga-paragraph2{
+    color: black;
+    width: 305px;
+    margin-left: 50px;
+    font-size: 15px;
+}
+.yogaparagraph2sp1{
+    color: black;
+    margin-left: 1px;
+}
+.yogaparagraph2sp2{
+    color: black;
+    margin-left: 1px;
+}
+.yogapic{
+    width: 300px;
+    margin-top: 400px;
+    margin-left: 60px;
+}
+.yogafirstlastparagraph{
+    color: #111111;
+    margin-left: 140px;
+    font-size: 15px;
+    margin-top: 125px;
+}
+.yogalastbtn{
+    margin-left: 100px;
+    border: 2px solid #111111;
+    margin-top: 125px;
+}
+/* ////////// */
+.nextone{
+    height: 650px;
+}
+.nexone-heading{
+    font-size: 28px;
+    width: 350px;
+    font-weight: 200;
+    margin-left: -40px;
+}
+.nextone-paragraph{
+    font-size: 15px;
+    margin-left: -50px;
+    width: 450px;
+}
+.nextonelastp{
+    margin-left: 145px;
+    margin-top: 50px;
+    font-size: 15px;
+}
+.nextbtn{
+    margin-left: 105px;
+    margin-top: 50px;
+    border: 2px solid white;
+    font-size: 15px;
+    padding: 15px 60px;
+}
+/* ///////// */
+.incredible{
+    height: 950px;
+}
+.incrediblepicleft{
+    width: 350px;
+    margin-top: 80px;
+    margin-left: 10px;
+}
+.incredible-heading{
+    margin-left: 580px;
+    width: 300px;
+    margin-top: 25px;
+    font-size:30px;
+}
+.incredibleparagraph{
+    color: #111111;
+    margin-left: 580px;
+    font-size: 15px;
+}
+.incredible-paragraph1{
+    margin-left: 580px;
+    font-size: 18px;
+    width: 300px;
+}
+.incredible-paragraph2{
+    margin-left: 580px;
+    font-size: 18px;
+    width: 300px;
+}
+.incredible-btn{
+    margin-left: 575px;
+    border: 2px solid #111111;
+    font-size: 15px;
+    padding: 18px 50px;
+}
+/* /////////// */
+.meet{
+    height: 1100px;
+}
+.meet-heading{
+    font-size: 35px;
+    width: 350px;
+}
+.meet-paragraph1{
+    font-size: 17px;
+    width: 400px;
+}
+.meet-paragraph2{
+    font-size: 17px;
+    width: 400px;
+}
+.meet-paragraph3{
+    font-size: 17px;
+    width: 400px;
+}
+.meetparagraphlastone{
+    font-size: 15px;
+}
+.meetlastone{
+    font-size: 15px;
+}
+.meet-btn{
+    padding: 15px 50px;
+    font-size: 15px;
+    margin-left: 35px;
+}
+.meet-pic{
+    width: 500px;
+    margin-top: 200px;
+    margin-left: 450px;
+}
+/* //////// */
+.contact{
+    height: 1850px;
+}
+.contact-heading{
+    font-size: 35px;
+}
+.contact-paragraph{
+    font-size: 20px;
+    width: 380px;
+    color: #111111;
+    filter: blur(0);
+    font-weight: 300;
+}
+.line1{
+    width: 300px;
+}
+.contact-h4{
+    font-size: 30px;
+}
+.contact-paragraph2{
+    font-size: 19px;
+    font-weight: 300;
+    filter: blur(0);
+}
+.line2{
+    width: 300px;
+}
+.contact-h42{
+    font-size: 25px;
+}
+.contact-paragraph3{
+    font-size: 19px;
+    font-weight: 300;
+    filter: blur(0);
+}
+.line3{
+    width: 300px;
+}
+.contact-h43{
+    font-size: 25px;
+}
+.contact-paragraph4{
+    font-size: 19px;
+    font-weight: 300;
+    filter: blur(0);
+}
+.contact-lastparagrah{
+    font-size: 15px;
+}
+form{
+    margin-left: -50px;
+    width: 380px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.form-heading{
+    font-size: 28px;
+}
+.form-paragraph{
+    font-size: 18px;
+    width: 300px;
+}
+.name1{
+    font-size: 18px;
+}
+#input1{
+    width: 300px;
+    font-size: 15px;
+}
+#input1::-webkit-input-placeholder{
+    font-size: 15px;
+}
+.name2{
+    font-size: 18px;
+}
+#input2{
+    width: 300px;
+    font-size: 15px;
+}
+#input2::-webkit-input-placeholder{
+    font-size: 15px;
+}
+textarea{
+    width: 300px;
+    font-size: 15px;
+}
+.form-btn{
+    padding: 15px 130px;
+    margin-left: 25px;
+}
+.footer-p1{
+    margin-left: -330px;
+    font-size: 15px;
+}
+.footer-p2{
+    margin-left: 90px;
+    font-size: 10px;
+}
+}
